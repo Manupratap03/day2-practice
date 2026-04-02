@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 2</title>
+</head>
+<body>
+    <h1 id="title">Hello ji</h1>
+    
+    <button onclick="changeText()">want to change text</button>
+    <h2 id="output"></h2>
+
+<input id="nameInput">
+<button onclick="showName()">Submit</button>
+
+    <script>
+        let heading = document.getElementById("title");
+        heading.innerText = "Hello Manu Pratap";
+        heading.style.color = "red";
+
+        function changeText(){
+            heading.innerText = "I am Manu Pratap";
+            heading.style.color = "blue";
+        }
+        
+        function showName() {
+  let name = document.getElementById("nameInput").value;
+  document.getElementById("output").innerText = "Hello " + name;
+}
+        
+    </script>
+</body>
+</html>
